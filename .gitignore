@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Playwright output
+test-results/
+reports/
+.features-gen/
+playwright-report/
+
+# Screenshots & media
+*.png
+*.webm
+*.mp4
+tests/screenshots/
+tests/bdd/features/**/*.png
+
+# Generated report files
+*.pdf
+*.docx
+*.csv
+
+# Logs & misc
+*.log
+.DS_Store
+Thumbs.db
